@@ -1,0 +1,52 @@
+﻿tr;en
+Kontrol Et;Check
+Tamamen Kontrol Dışında;"Exactly Out
+of
+Control"
+Çok Yüksek Derecede KD;"Very High degree
+of
+OoC"
+Yüksek Derecede KD;"High degree
+of
+OoC"
+Düşük Derecede KD;"Low degree
+of
+OoC"
+Çok Yüksek Derecede KA;"Very High degree
+of
+IC"
+Yüksek Derecede KA;"High degree
+of
+IC"
+Düşük Derecede KA;"Low degree
+of
+IC"
+Kontrol Altında;"In
+Control"
+Kontrol Dışında;"Out
+of
+Control"
+Örnek Sayısı;Number of samples
+ÜKL uzaklığı;UCL distance
+Ü2s uzaklığı;U2s distance
+Ü1s uzaklığı;U1s distance
+MÇ uzaklığı;CL distance
+A1s uzaklığı;L1s distance
+A2s uzaklığı;L2s distance
+AKL uzaklığı;LCL distance
+KA: Kontrol Altında;IC: In-Control
+KD: Kontrol Dışında;OoC: Out-of-Control
+Ö1-Ö5;S1-S5
+Ö6-Ö10;S6-S10
+Ö11-Ö15;S11-S15
+s Grafiği;s Chart
+X Grafiği;X Chart
+u Grafiği;u Chart
+c Grafiği;c Chart
+p Grafiği;p Chart
+np Grafiği;np Chart
+Ö;S
+R Grafiği;R Chart
+ÜKL;UCL
+MÇ;CL
+AKL;LCL
